@@ -22,8 +22,6 @@
     </div>
     <script>
       document.getElementById("openOptions").addEventListener("click", () => chrome.runtime.openOptionsPage());
-              if (tab && tab.id) chrome.scripting.executeScript({target: {tabId: tab.id}, func: () => window.dispatchEvent(new CustomEvent("kcc_recalc"))});
-      });
     </script>
   </body>
 </html>
